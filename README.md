@@ -1,4 +1,4 @@
-# CCASAP — Chinese Convert As Soon As Possible
+# CCASAP — Chinese Conversion as Soon as Possible
 
 [中文](#中文) · [English](#english)
 
